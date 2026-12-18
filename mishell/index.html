@@ -47,7 +47,7 @@
       <a href="#code" data-gate="eqiHyBGmdvwaIbvJ8B4K+iwSRhfJpxvqiC+FcxzdaSUEvGlpLk1E6XKF8/GN7n9mJgvPJG2Gj1SUy4IrLV2r9ee3s8eMe7fhC0QKp11fp4ss0ivk+06FBCIZjYoP2JFuZSI=" target="_blank" rel="noopener noreferrer">Rider</a>
       <a href="#code" data-gate="T9vLVyKrvuxrm65IOUUXPhMz/kkYHEV02Z2XPh7hrIWJuPjD6qznYINJU6h1GZXYJytCuqsANXDW6NeXp+kOLpmHwqXUTN4/qgof35CIKXfe+TG+0nhTtIt2v5D/16Gzs46TvecWaoHd5FQelasAew==" target="_blank" rel="noopener noreferrer">Biography</a></div>
     </div>
-    <h1 class="name">Mishell</h1>
+    <h1 class="name name--logo"><img src="/img/mishell-logo.png" alt="Mishell" width="800" height="388"></h1>
     <div class="plats">
     <a href="https://open.spotify.com/artist/3kCsXVpVs1ZhLnIVkNzdHJ" target="_blank" rel="noopener noreferrer" title="Spotify" aria-label="Mishell on Spotify"><svg aria-hidden="true"><use href="/assets/sprite.svg#ic-spotify"/></svg></a>
     <a href="https://soundcloud.com/mishellmusik" target="_blank" rel="noopener noreferrer" title="SoundCloud" aria-label="Mishell on SoundCloud"><svg aria-hidden="true"><use href="/assets/sprite.svg#ic-soundcloud"/></svg></a>
@@ -148,6 +148,7 @@
     <a class="btn" href="#code" data-gate="GLCarVCiHeJVoaMbIQp9dxk5ze6OcfK4I4D5VhZeKWNIKjHni1bbiJUAhCdZlgG5fMO6BuZjM+CjchJVJPYl7ObrsMiXdlkRK7AjY2EkCsVFbk1jA/5Xxcvyxur5akQSGvQ7B1PosZVhSZd35VU4A94GCyBlm/TmDZ9xIVZh/90wtZe4d0m9WTFd9LrHeEaWIdiVeQ==" target="_blank" rel="noopener noreferrer"><span>Videos <i class="plus" aria-hidden="true"></i></span></a>
     <a class="btn" href="#code" data-gate="usNjPQWO88XLuIex/c2YOlCG2O4P9Xd+BHnz0pyAtGbQHu3WmxFqxLQjxH8Rhcpj8MXloIid29Fw7LN1ce746WNxIt/vx2RMkFf9qh+o1ZUG46SANvKgOj/BPzcDk+RTtQY=" target="_blank" rel="noopener noreferrer"><span>Rider <i class="plus" aria-hidden="true"></i></span></a>
     <a class="btn" href="#code" data-gate="Xq/ysIZ9fz3PHIoYzbkfHA/eT4xuW3lFBXPATQpbL9ql+trqC+G0ut6jQfGgrsxidApNbBHrnLQHWZACwR/pzdNqODoy+M83t7i4F0pOmTNNZJ3X6mXy5gPwiYwwdMa5DBzE82wBcMSyxL8Z87xFMw==" target="_blank" rel="noopener noreferrer"><span>Biography <i class="plus" aria-hidden="true"></i></span></a>
+    <a class="btn" href="#code" data-gate="LiyXtxPftTWG2TimipK2DaI2f0CpsNBcFbi9xtUtNUkYIcTSCQmiAUfZ9wNlzxrD18Ge3cvmUwawI+prypF/EaOpjDkGFHl6ZC3L4FQI8+ZBknoE7y1k26hRa2pelsTzhLDsp1GgAartkL5xWbMyLv5UHHSPl4KfObAh5j7w1Zl5ExMAqGt3KRANnnE2" target="_blank" rel="noopener noreferrer"><span>Logo <i class="plus" aria-hidden="true"></i></span></a>
   </div>
 
   <!-- The EPK listed Strange Talent and Ritual Artists here. Replaced with
@@ -168,15 +169,15 @@
 <nav class="dock" aria-label="Quick links"><a href="#code" data-gate="38vMQf2oiya1uhuzBvjWZQDA02SurO5cEQdKn2fdG5h4Uh9V9FdWP49zEDYFmjVrOhbuL8+OTf6C7mtrtO9lIjKYZk5zx+oEBWNKA09hL7VL9XO3Ir3gbuSWx5wRyLVKqlw=" target="_blank" rel="noopener noreferrer">Rider</a><a href="#code" data-gate="YKAAx4GXf3u0iuQqCVcMvxgoijQHuY7TvENp4ypHb2GQuTxMl6l9HmeQ/ucHMGnNo+9EiXXIXiqI7GjFcOTuezBkPzk9LP50qtYuPM+ZKjdExvC4IP/WyXEXG/c+rk6fFm/EpqT+o8PRdY1xS22uo0bi9NBi8CJ8cDdJWNoeOB2UlNNWqlhLpFbKBr13X9AQcjbXg5Xq0lP2" target="_blank" rel="noopener noreferrer">Photos</a></nav>
 
 <script>
-/* SoundCloud Spotlight — the five items pinned on his profile, in his order.
+/* SoundCloud Spotlight — the items pinned on his profile (hand-copied: re-sync when he changes them), in his order.
    Built in JS so the list lives in one place and the iframes stay lazy. */
 const LAND_MASK = "AAAAAAYd8P///wAA+AAAAAA8AAAAAAAAAAAwAnw////4AAIAAAAAAGAAAAAAAAAAADivwAf//wAAAAADAAf/wAHYAAAAAADoi3sAP//gAAAAAMAD///sAAAAgBgACfwz/AD/+gAAAwAEHf///+/8gBAP/7/nJdjwD/+AAAH/AA7f///////f4P//////h8H/gAAAf/6//f////////Mf/////9H4D8AeAA+ev///////////AP/////4A0B4AAAD5/////////////Af3////gHgA4AAAH5///////////LwAHgH///gHkAAAAAH4/////////+CIAABAB///4D+AAAAGCx/////////4A8AAIAAf///n/gAAAOCD/////////wA4AAAAAf///n/wAAAbP///////////AgAAAAAP/////wAAADf//////////9AAAAAAAF////0YAAAB///////////9AAAAAAAD////8EAAAB///////////5AAAAAAAD////2AAAAB/f5f///////wAAAAAAAD////gAAAAfxnwP///////jAAAAAAAD////AAAAAPCb3///////+CAAAAAAAD///8AAAAAfALf//////+ECAAAAAAAB///8AAAAAGHQP///////mMAAAAAAAA///8AAAAAH+Ai///////E8AAAAAAAAf//wAAAAAP/AA///////BgAAAAAAAAP//gAAAAAf/73///////gAAAAAAAAAD/AQAAAAAf////f/////gAAAAAAAAAF+AQAAAAB///+/n/////AAAAAAAAAAC+AAAAAAB///+f0H////AAAAAAAAAAAeAwAAAAD////f/B///8gAAAAAAAAAAeGEAAAAH////v+B/z/AAAAAAAAAAAAPMAgAAAD////n+A/B+gAAAAAAAAAAAD8AAAAAD////n4AeB/AgAAAAAAAAAAAPAAAAAH////3gAcAfAgAAAAAAAAAAADAAAAAD////6AAcAfggAAAAAAAAAAABDwAAAD////8wAMATAIAAAAAAAAAAAAr/AAAB/////gAKASAAAAAAAAAAAAAAH/gAAA/////gACAAAIAAAAAAAAAAAAH/8AAAaH///AAAAsGAAAAAAAAAAAAAH/+AAAAB//+AAAAUOAAAAAAAAAAAAAP/+AAAAB//8AAAAYegAAAAAAAAAAAAP//gAAAD//4AAAAMeBgAAAAAAAAAAAP//8AAAB//wAAAAGdiuAAAAAAAAAAAf///AAAA//wAAAACAQHgAAAAAAAAAAP///gAAA//wAAAABwAHwgAAAAAAAAAH///AAAA//wAAAAACIDQIAAAAAAAAAH//+AAAAf/wAAAAAAAAAAAAAAAAAAAD//+AAAA//wgAAAAABxAAAAAAAAAAAD//+AAAA//wgAAAAAPxgBAAAAAAAAAA//8AAAA//jgAAAAAf5gAAAAAAAAAAAf/8AAAA//DgAAAAAf/gAAAAAAAAAAAf/8AAAAf/DAAAAAD//4CAAAAAAAAAAf/wAAAAf/DAAAAAH//4AAAAAAAAAAAf/AAAAAf+CAAAAAH//8AAAAAAAAAAAf/AAAAAP8AAAAAAH//+AAAAAAAAAAA/+AAAAAP8AAAAAAH//+AAAAAAAAAAA/+AAAAAH4AAAAAAD//+AAAAAAAAAAA/8AAAAAHwAAAAAADwf8AAAAAAAAAAA/gAAAAAAAAAAAAACAH4AIAAAAAAAAB/wAAAAAAAAAAAAAAAD4AEAAAAAAAAB+AAAAAAAAAAAAAAAAAAAGAAAAAAAAB6AAAAAAAAAAAAAAAAAwAMAAAAAAAAA8AAAAAAAAAAAAAAAAAQAYAAAAAAAAB4AAAAAAAAAAAAAAAAAAAwAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAADwAAAAAAAAAACAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
 const SPOTLIGHT = [
+  ['Mishell @Mess The Lost Village 10/9/26',           'https://soundcloud.com/mishellmusik/mishell-mess-the-lost-village'],
+  ['Late Night Visions',                               'https://soundcloud.com/mishellmusik/sets/late-night-visions'],
   ['Get Messy',                                        'https://soundcloud.com/mishellmusik/sets/get-messy'],
-  ['Michael Jackson — Billie Jean (Mishell & Oi Edit)','https://soundcloud.com/mishellmusik/htgrfdsrer545hgfds'],
+  ['Energy',                                           'https://soundcloud.com/mishellmusik/sets/energy'],
   ['Meidum Festival',                                  'https://soundcloud.com/mishellmusik/sets/meidum-festival'],
-  ['Creep f. KINNA MONE',                              'https://soundcloud.com/mishellmusik/sets/creep-f-kinna-mone-1'],
-  ['Desire',                                           'https://soundcloud.com/mishellmusik/sets/desire'],
 ];
 document.getElementById('sc-grid').innerHTML = SPOTLIGHT.map(([title,url]) => {
   const p = new URLSearchParams({
