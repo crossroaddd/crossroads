@@ -294,3 +294,7 @@ a{color:inherit;text-decoration:none}
 /* single SoundCloud profile player (Dor Danino) */
 .sc__grid.sc__grid--one{grid-template-columns:1fr}
 .sc__grid--one iframe{height:380px}
+
+/* artist wordmark in place of the name (Mishell) */
+.name--logo{line-height:0}
+.name--logo img{width:min(100%,560px);height:auto}
